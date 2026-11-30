@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171916">
+<meta name="description" content="Folheie o cardápio The Brothers Gastrobar. Conheça os pratos e guarde seus favoritos para mostrar ao garçom.">
+<title>The Brothers | À mesa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="menu.js">
+</script>
+<script defer src="app.js">
+</script>
+</head>
+<body>
+<script src="icons.js">
+</script>
+<div class="reading-progress" aria-hidden="true">
+</div>
+<header class="header">
+<a href="#inicio" class="brand" aria-label="The Brothers início">
+<img src="assets/logo-oficial.jpg" alt="Logotipo oficial The Brothers Gastro Bar" width="56" height="56">
+<span>THE BROTHERS<small>GASTROBAR · À MESA</small>
+</span>
+</a>
+<span class="demo-label">CARDÁPIO DEMONSTRATIVO</span>
+<button class="saved-trigger" data-open-saved aria-label="Abrir itens guardados">
+<span data-icon="bookmark">
+</span>
+<span>Guardados</span>
+<b class="saved-count">0</b>
+</button>
+</header>
+<main id="inicio">
+<section class="introduction reveal">
+<div>
+<p class="eyebrow">BEM-VINDO À NOSSA MESA</p>
+<h1>Um cardápio.<br>
+<em>Muitos bons encontros.</em>
+</h1>
+</div>
+<div class="intro-note">
+<span data-icon="book">
+</span>
+<p>Folheie, descubra e guarde seus favoritos.<br>Depois, é só mostrar ao garçom.</p>
+<a href="#cardapio">Começar a folhear <span data-icon="chevronDown">
+</span>
+</a>
+</div>
+</section>
+<section id="cardapio" class="menu-section" aria-label="Livro do cardápio">
+<div class="menu-toolbar">
+<button class="category-trigger" id="categoryTrigger">
+<span data-icon="grid">
+</span>
+<span>Todas as categorias</span>
+<span data-icon="chevronDown">
+</span>
+</button>
+<label class="search">
+<span data-icon="search">
+</span>
+<input id="search" type="search" placeholder="O que você procura?" aria-label="Buscar pratos e ingredientes">
+<kbd>/</kbd>
+</label>
+</div>
+<nav id="categories" class="category-strip" aria-label="Categorias">
+</nav>
+<div class="book-scene reveal">
+<div class="book-edge" aria-hidden="true">
+</div>
+<div id="book" class="book">
+<section class="book-left" id="editorialPage" aria-label="Apresentação da categoria">
+</section>
+<section class="book-right" id="menuPage" aria-labelledby="categoryTitle">
+</section>
+<div class="book-spine" aria-hidden="true">
+</div>
+</div>
+</div>
+<div class="book-controls">
+<button id="prevPage" class="page-button">
+<span data-icon="chevronLeft">
+</span>
+<span>Folha anterior</span>
+</button>
+<div class="page-position">
+<span id="pageNumber" aria-live="polite">
+</span>
+<span class="gesture-note">DESLIZE PARA FOLHEAR</span>
+</div>
+<button id="nextPage" class="page-button">
+<span>Próxima folha</span>
+<span data-icon="chevronRight">
+</span>
+</button>
+</div>
+<p class="selection-hint">
+<span data-icon="bookmark">
+</span> Gostou? Guarde. Sua seleção fica neste dispositivo.</p>
+<div id="searchAnnouncement" class="sr-only" role="status">
+</div>
+</section>
+<section class="table-note reveal">
+<span data-icon="fork">
+</span>
+<div>
+<h2>Escolha com calma.<br>
+<em>A boa conversa fica por sua conta.</em>
+</h2>
+<p>Este é um cardápio demonstrativo. Guarde os itens que deseja, chame o garçom e mostre sua seleção. A confirmação é feita pessoalmente com a equipe.</p>
+</div>
+<button class="gold-button" data-open-saved>
+<span data-icon="bookmark">
+</span> Ver meus guardados</button>
+</section>
+</main>
+<footer>
+<a class="footer-brand" href="https://www.instagram.com/thebrothers.gastrobar/" target="_blank" rel="noopener">
+<img src="assets/logo-oficial.jpg" alt="The Brothers Gastro Bar" width="52" height="52">
+<span>Fogo, sabor & bons encontros.<small>@thebrothers.gastrobar</small>
+</span>
+</a>
+<span>Preços e disponibilidade sujeitos à confirmação com a equipe.</span>
+<a href="https://the-brothers-gastrobar.goomer.app/menu" target="_blank" rel="noopener">Consultar cardápio original <span data-icon="external">
+</span>
+</a>
+</footer>
+<nav class="mobile-bar" aria-label="Navegação rápida">
+<a href="#cardapio">
+<span data-icon="book">
+</span>Cardápio</a>
+<button id="mobileSearch">
+<span data-icon="search">
+</span>Buscar</button>
+<button data-open-saved>
+<span data-icon="bookmark">
+</span>Guardados <b class="saved-count">0</b>
+</button>
+</nav>
+<dialog id="detailDialog" aria-labelledby="detailName">
+<button class="dialog-close" aria-label="Fechar detalhes">
+<span data-icon="close">
+</span>
+</button>
+<div id="detailBody">
+</div>
+</dialog>
+<dialog id="savedDialog" aria-labelledby="savedTitle">
+<button class="dialog-close" aria-label="Fechar guardados">
+<span data-icon="close">
+</span>
+</button>
+<div class="dialog-content">
+<p class="eyebrow">PARA COMPARTILHAR À MESA</p>
+<h2 id="savedTitle">Meus guardados</h2>
+<p class="saved-intro">Sua lista para mostrar ao garçom. Você pode ajustar as quantidades antes.</p>
+<div id="savedItems">
+</div>
+<div id="savedSummary">
+</div>
+</div>
+</dialog>
+<dialog id="categoriesDialog" aria-labelledby="categoriesTitle">
+<button class="dialog-close" aria-label="Fechar categorias">
+<span data-icon="close">
+</span>
+</button>
+<div class="dialog-content">
+<p class="eyebrow">ÍNDICE DO CARDÁPIO</p>
+<h2 id="categoriesTitle">Encontre seu momento.</h2>
+<div id="categoryGrid">
+</div>
+</div>
+</dialog>
+<div id="toast" role="status">
+</div>
+</body>
+</html>
